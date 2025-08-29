@@ -1,0 +1,18 @@
+{
+"name" "Minha primeira App Progressiva",
+"short_name" "Primeira PWA",
+"icons":
+
+
+
+
+
+
+
+
+"lang": "pt-BR",
+"start_url": "/index,html",
+"display": "standalone",
+"background_color": "white",
+"theme_color": "white"
+}
